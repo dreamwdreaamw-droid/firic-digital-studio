@@ -82,6 +82,10 @@ nav {
   font-size: 14px;
 }
 
+.nav-links a {
+  transition: .25s;
+}
+
 .nav-links a:hover {
   color: var(--light-blue);
 }
@@ -198,12 +202,13 @@ h2 {
   border: 1px solid #23324a;
   border-radius: 18px;
   padding: 30px;
-  transition: .3s;
+  transition: transform .3s, border-color .3s, box-shadow .3s;
 }
 
 .card:hover {
   transform: translateY(-5px);
   border-color: var(--blue);
+  box-shadow: 0 8px 30px #287bff15;
 }
 
 .symbol {
@@ -278,6 +283,8 @@ h2 {
   margin-top: 25px;
 }
 
+/* PORTFOLIO */
+
 .portfolio-card {
   overflow: hidden;
   padding: 0;
@@ -306,18 +313,21 @@ h2 {
   background: radial-gradient(ellipse, #392e16, #090909 80%);
   color: #d7b66a;
   border-bottom: 1px solid #8c7138;
+  text-shadow: 0 0 20px #d7b66a40;
 }
 
 .baxter {
   background: radial-gradient(ellipse, #471019, #090909 80%);
   color: #ff4141;
   border-bottom: 1px solid #a92d2d;
+  text-shadow: 0 0 20px #ff414140;
 }
 
 .braintree {
   background: radial-gradient(ellipse, #423a08, #090909 80%);
   color: #ffdb26;
   border-bottom: 1px solid #9e891b;
+  text-shadow: 0 0 20px #ffdb2640;
 }
 
 .project-info {
@@ -337,6 +347,73 @@ h2 {
   width: 100%;
 }
 
+/* SELECTED PACKAGES */
+
+.selected-package {
+  text-align: center;
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid #23324a;
+}
+
+.selected-package small {
+  display: block;
+  color: #a4afc3;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.package-tag {
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  padding: 9px 26px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  transition: transform .3s;
+}
+
+.package-tag:hover {
+  transform: scale(1.06);
+}
+
+.tag-basic {
+  color: #d4deef;
+  background: #172033;
+  border: 1px solid #42516b;
+}
+
+.tag-premium {
+  color: #70b7ff;
+  background: #102344;
+  border: 1px solid #287bff;
+  animation: premiumGlow 2.5s infinite ease-in-out;
+}
+
+.tag-premium::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #ffffff30,
+    transparent
+  );
+  transform: skewX(-20deg);
+  animation: shine 4s infinite;
+  pointer-events: none;
+}
+
+/* ABOUT */
+
 .about {
   max-width: 800px;
   margin: auto;
@@ -347,6 +424,8 @@ h2 {
   color: var(--muted);
   font-size: 18px;
 }
+
+/* CONTACT */
 
 .contact {
   text-align: center;
@@ -373,6 +452,8 @@ footer a {
   color: var(--light-blue);
 }
 
+/* ANIMATIONS */
+
 @keyframes appear {
   from {
     opacity: 0;
@@ -383,6 +464,42 @@ footer a {
     transform: translateY(0);
   }
 }
+
+@keyframes premiumGlow {
+  0%, 100% {
+    box-shadow: 0 0 8px #287bff40;
+  }
+  50% {
+    box-shadow: 0 0 25px #287bff90;
+  }
+}
+
+@keyframes shine {
+  0% {
+    left: -100%;
+  }
+  45%, 100% {
+    left: 150%;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  translate: 0 25px;
+  transition:
+    opacity .7s ease,
+    translate .7s ease,
+    transform .3s ease,
+    border-color .3s ease,
+    box-shadow .3s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* MOBILE VERSION */
 
 @media (max-width: 900px) {
   .grid {
@@ -418,6 +535,11 @@ footer a {
     transition: none !important;
     scroll-behavior: auto !important;
   }
+
+  .reveal {
+    opacity: 1;
+    translate: none;
+  }
 }
 </style>
 </head>
@@ -446,10 +568,14 @@ footer a {
 
 <main>
 
+<!-- HOME -->
+
 <section class="hero" id="home">
   <div class="hero-content">
 
-    <div class="eyebrow">Firic Digital Studio · UK</div>
+    <div class="eyebrow">
+      Firic Digital Studio · UK
+    </div>
 
     <h1>
       Your Business.<br>
@@ -549,6 +675,7 @@ footer a {
 <section class="section" id="pricing">
 
   <div class="section-heading">
+
     <div class="eyebrow">Simple and transparent</div>
 
     <h2>
@@ -556,6 +683,7 @@ footer a {
     </h2>
 
     <p>Professional websites at affordable prices.</p>
+
   </div>
 
   <div class="grid">
@@ -609,9 +737,11 @@ footer a {
         <li>1–5 star customer ratings</li>
         <li>Cloudflare Turnstile anti-bot protection</li>
         <li>Replies to customer reviews</li>
+
         <li class="premium-feature">
           AI-assisted review moderation
         </li>
+
         <li>3 days of support</li>
       </ul>
 
@@ -689,6 +819,7 @@ footer a {
 <section class="section" id="portfolio">
 
   <div class="section-heading">
+
     <div class="eyebrow">Real projects</div>
 
     <h2>
@@ -696,6 +827,7 @@ footer a {
     </h2>
 
     <p>Discover websites created by Firic Digital Studio.</p>
+
   </div>
 
   <div class="grid">
@@ -729,6 +861,13 @@ footer a {
           Visit Live Website ↗
         </a>
 
+        <div class="selected-package">
+          <small>Package Selected</small>
+          <span class="package-tag tag-premium">
+            PREMIUM
+          </span>
+        </div>
+
       </div>
 
     </article>
@@ -761,6 +900,13 @@ footer a {
           Visit Live Website ↗
         </a>
 
+        <div class="selected-package">
+          <small>Package Selected</small>
+          <span class="package-tag tag-basic">
+            BASIC
+          </span>
+        </div>
+
       </div>
 
     </article>
@@ -792,6 +938,13 @@ footer a {
            rel="noopener noreferrer">
           Visit Live Website ↗
         </a>
+
+        <div class="selected-package">
+          <small>Package Selected</small>
+          <span class="package-tag tag-basic">
+            BASIC
+          </span>
+        </div>
 
       </div>
 
@@ -870,6 +1023,58 @@ footer a {
   </a>
 
 </footer>
+
+<!-- SCROLL ANIMATIONS -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  if (reducedMotion || !("IntersectionObserver" in window)) {
+    return;
+  }
+
+  const elements = document.querySelectorAll(
+    ".card, .section-heading, .about"
+  );
+
+  const observer = new IntersectionObserver(
+    function (entries) {
+
+      entries.forEach(function (entry) {
+
+        if (entry.isIntersecting) {
+
+          entry.target.classList.add("visible");
+
+          observer.unobserve(entry.target);
+
+        }
+
+      });
+
+    },
+    {
+      threshold: 0.08
+    }
+  );
+
+  elements.forEach(function (element) {
+
+    const rect = element.getBoundingClientRect();
+
+    if (rect.top >= window.innerHeight) {
+      element.classList.add("reveal");
+      observer.observe(element);
+    }
+
+  });
+
+});
+</script>
 
 </body>
 </html>
