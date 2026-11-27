@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Firic Digital Studio — modern and affordable websites for UK businesses.">
+<meta name="description" content="Firic Digital Studio — professional and affordable website design for UK businesses.">
 <title>Firic Digital Studio | Web Design UK</title>
 
 <style>
@@ -12,7 +12,6 @@
   --blue: #287bff;
   --light-blue: #70b7ff;
   --dark: #05070d;
-  --panel: #0c1220;
   --muted: #a4afc3;
 }
 
@@ -42,7 +41,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(5,7,13,.94);
+  background: rgba(5,7,13,.96);
   backdrop-filter: blur(15px);
   border-bottom: 1px solid #17243a;
 }
@@ -135,19 +134,25 @@ h1 {
 
 .btn {
   display: inline-block;
-  padding: 14px 28px;
+  padding: 14px 25px;
   border-radius: 8px;
   background: var(--blue);
   color: white;
   font-weight: bold;
   transition: .25s;
   border: 1px solid var(--blue);
+  text-align: center;
 }
 
 .btn:hover {
   transform: translateY(-3px);
   box-shadow: 0 0 30px #287bff65;
   background: #438cff;
+}
+
+a:focus-visible {
+  outline: 3px solid #8ddaff;
+  outline-offset: 5px;
 }
 
 .btn-outline {
@@ -183,7 +188,7 @@ h2 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
 }
 
@@ -243,6 +248,7 @@ h2 {
   padding: 9px 0;
   border-bottom: 1px solid #1b293c;
   color: #d4deef;
+  font-size: 15px;
 }
 
 .price-card li::before {
@@ -251,42 +257,72 @@ h2 {
   margin-right: 10px;
 }
 
-.price-card .btn {
-  text-align: center;
-}
-
 .premium {
   border: 1px solid var(--blue);
-  box-shadow: 0 0 35px #287bff25;
+  box-shadow: 0 0 35px #287bff35;
+}
+
+.premium-feature {
+  color: #70b7ff !important;
 }
 
 .portfolio-card {
-  max-width: 750px;
-  margin: auto;
   overflow: hidden;
   padding: 0;
+  display: flex;
+  flex-direction: column;
 }
 
 .project-preview {
-  background: radial-gradient(ellipse, #292418, #090909 70%);
-  min-height: 250px;
+  min-height: 220px;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  color: #d7b66a;
-  font-size: clamp(23px, 4vw, 38px);
-  font-weight: bold;
-  letter-spacing: 3px;
+  font-size: clamp(20px, 2.5vw, 29px);
+  font-weight: 900;
+  letter-spacing: 2px;
   padding: 25px;
+  transition: .3s;
+}
+
+.project-preview:hover {
+  filter: brightness(1.3);
+}
+
+.olli {
+  background: radial-gradient(ellipse, #392e16, #090909 80%);
+  color: #d7b66a;
+  border-bottom: 1px solid #8c7138;
+}
+
+.baxter {
+  background: radial-gradient(ellipse, #471019, #090909 80%);
+  color: #ff4141;
+  border-bottom: 1px solid #a92d2d;
+}
+
+.braintree {
+  background: radial-gradient(ellipse, #423a08, #090909 80%);
+  color: #ffdb26;
+  border-bottom: 1px solid #9e891b;
 }
 
 .project-info {
-  padding: 30px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
 .project-info p {
-  margin-bottom: 20px;
+  margin-bottom: 25px;
+  flex: 1;
+  font-size: 15px;
+}
+
+.project-info .btn {
+  width: 100%;
 }
 
 .about {
@@ -336,7 +372,7 @@ footer a {
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 900px) {
   .grid {
     grid-template-columns: 1fr;
   }
@@ -360,7 +396,7 @@ footer a {
   }
 
   section {
-    scroll-margin-top: 150px;
+    scroll-margin-top: 160px;
   }
 }
 
@@ -440,7 +476,25 @@ footer a {
     <article class="card">
       <div class="symbol">⚙</div>
       <h3>Website Support</h3>
-      <p>21 days of post-launch support to help you get started with your new website.</p>
+      <p>3 days of post-launch support to help you get started with your new website.</p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">★</div>
+      <h3>Professional Review Systems</h3>
+      <p>Customer reviews, five-star ratings, review moderation and business replies to help build customer trust.</p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">⛨</div>
+      <h3>Website Security</h3>
+      <p>Anti-bot protection, spam filtering and secure review submissions for advanced website features.</p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">↗</div>
+      <h3>Social Integration</h3>
+      <p>Connect your website with Facebook, social media, contact buttons and business location maps.</p>
     </article>
 
   </div>
@@ -466,7 +520,7 @@ footer a {
         <li>Modern design</li>
         <li>Mobile-friendly layout</li>
         <li>Contact buttons</li>
-        <li>21 days of support</li>
+        <li>3 days of support</li>
       </ul>
 
       <a class="btn"
@@ -486,7 +540,7 @@ footer a {
         <li>Custom website design</li>
         <li>Mobile-friendly layout</li>
         <li>Contact and social links</li>
-        <li>21 days of support</li>
+        <li>3 days of support</li>
       </ul>
 
       <a class="btn"
@@ -499,7 +553,7 @@ footer a {
     <article class="card price-card premium">
       <div class="package">PREMIUM</div>
       <div class="price">£450</div>
-      <p>A complete professional website for your business.</p>
+      <p>A complete professional website with advanced features.</p>
 
       <ul>
         <li>3–5 website pages</li>
@@ -507,7 +561,17 @@ footer a {
         <li>Responsive layout</li>
         <li>Portfolio or gallery</li>
         <li>Custom animations</li>
-        <li>21 days of support</li>
+        <li class="premium-feature">Professional review system</li>
+        <li>Five-star customer ratings</li>
+        <li>AI-assisted review moderation</li>
+        <li>Cloudflare Turnstile anti-bot protection</li>
+        <li>Anti-spam and advertising filters</li>
+        <li>Abusive content and threat filtering</li>
+        <li>Suspicious link filtering</li>
+        <li>Review approval and visibility controls</li>
+        <li>Replies to customer reviews</li>
+        <li>Secure review management access</li>
+        <li>3 days of support</li>
       </ul>
 
       <a class="btn"
@@ -518,6 +582,11 @@ footer a {
     </article>
 
   </div>
+
+  <p style="color:#a4afc3;text-align:center;font-size:13px;margin-top:25px;">
+    Any third-party service, hosting or domain charges will be discussed before your order.
+  </p>
+
 </section>
 
 <section class="section" id="portfolio">
@@ -528,27 +597,82 @@ footer a {
     <p>Discover websites created by Firic Digital Studio.</p>
   </div>
 
-  <article class="card portfolio-card">
+  <div class="grid">
 
-    <div class="project-preview">
-      OLLI HANDYMAN<br>BRISTOL
-    </div>
+    <article class="card portfolio-card">
 
-    <div class="project-info">
-      <h3>Olli Handyman Bristol</h3>
-      <p>
-        A professional business website featuring services,
-        a project gallery, customer reviews and contact options.
-      </p>
-
-      <a class="btn"
+      <a class="project-preview olli"
          href="https://olihandymanbristol.netlify.app/"
          target="_blank" rel="noopener noreferrer">
-        Visit Live Website ↗
+        OLLI HANDYMAN<br>BRISTOL
       </a>
-    </div>
 
-  </article>
+      <div class="project-info">
+        <h3>Olli Handyman Bristol</h3>
+        <p>
+          A professional business website featuring services,
+          a project gallery and an advanced customer review system
+          with anti-bot and anti-spam protection.
+        </p>
+
+        <a class="btn"
+           href="https://olihandymanbristol.netlify.app/"
+           target="_blank" rel="noopener noreferrer">
+          Visit Live Website ↗
+        </a>
+      </div>
+
+    </article>
+
+    <article class="card portfolio-card">
+
+      <a class="project-preview baxter"
+         href="https://baxterhandymanleeds.netlify.app/"
+         target="_blank" rel="noopener noreferrer">
+        BAXTER HANDYMAN<br>LEEDS
+      </a>
+
+      <div class="project-info">
+        <h3>Baxter Handyman Leeds</h3>
+        <p>
+          A handyman business website with a bold visual identity,
+          presented in our portfolio of web design projects.
+        </p>
+
+        <a class="btn"
+           href="https://baxterhandymanleeds.netlify.app/"
+           target="_blank" rel="noopener noreferrer">
+          Visit Live Website ↗
+        </a>
+      </div>
+
+    </article>
+
+    <article class="card portfolio-card">
+
+      <a class="project-preview braintree"
+         href="https://braintreehandymansom.netlify.app/"
+         target="_blank" rel="noopener noreferrer">
+        BRAINTREE<br>HANDYMAN
+      </a>
+
+      <div class="project-info">
+        <h3>Braintree Handyman</h3>
+        <p>
+          A business website for handyman services,
+          presented in our portfolio of professional web design projects.
+        </p>
+
+        <a class="btn"
+           href="https://braintreehandymansom.netlify.app/"
+           target="_blank" rel="noopener noreferrer">
+          Visit Live Website ↗
+        </a>
+      </div>
+
+    </article>
+
+  </div>
 </section>
 
 <section class="section" id="about">
@@ -601,4 +725,3 @@ footer a {
 
 </body>
 </html>
-
