@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Firic Digital Studio — professional and affordable website design for UK businesses.">
+<meta name="description" content="Firic Digital Studio — professional, modern and affordable website design for businesses across the UK.">
+<meta name="theme-color" content="#05070d">
 <title>Firic Digital Studio | Web Design UK</title>
 
 <style>
@@ -196,7 +197,7 @@ h2 {
   background: linear-gradient(145deg, #101a2c, #090e18);
   border: 1px solid #23324a;
   border-radius: 18px;
-  padding: 32px;
+  padding: 30px;
   transition: .3s;
 }
 
@@ -245,6 +246,9 @@ h2 {
 }
 
 .price-card li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
   padding: 9px 0;
   border-bottom: 1px solid #1b293c;
   color: #d4deef;
@@ -254,7 +258,7 @@ h2 {
 .price-card li::before {
   content: "✓";
   color: var(--light-blue);
-  margin-right: 10px;
+  flex-shrink: 0;
 }
 
 .premium {
@@ -264,6 +268,14 @@ h2 {
 
 .premium-feature {
   color: #70b7ff !important;
+  font-weight: bold;
+}
+
+.pricing-note {
+  color: var(--muted);
+  text-align: center;
+  font-size: 13px;
+  margin-top: 25px;
 }
 
 .portfolio-card {
@@ -413,7 +425,8 @@ footer a {
 <body>
 
 <header>
-  <nav>
+  <nav aria-label="Main navigation">
+
     <a href="#home" class="logo">
       FIR<span>IC</span>
       <small>DIGITAL STUDIO</small>
@@ -427,6 +440,7 @@ footer a {
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </div>
+
   </nav>
 </header>
 
@@ -434,6 +448,7 @@ footer a {
 
 <section class="hero" id="home">
   <div class="hero-content">
+
     <div class="eyebrow">Firic Digital Studio · UK</div>
 
     <h1>
@@ -446,10 +461,18 @@ footer a {
       to help your business stand out online.
     </p>
 
-    <a class="btn" href="#pricing">Explore Our Packages</a>
-    <a class="btn btn-outline" href="#portfolio">View Our Work</a>
+    <a class="btn" href="#pricing">
+      Explore Our Packages
+    </a>
+
+    <a class="btn btn-outline" href="#portfolio">
+      View Our Work
+    </a>
+
   </div>
 </section>
+
+<!-- OUR SERVICES -->
 
 <section class="section" id="services">
 
@@ -464,210 +487,312 @@ footer a {
     <article class="card">
       <div class="symbol">&lt;/&gt;</div>
       <h3>Website Design</h3>
-      <p>Modern, clean and professional websites tailored to your brand and business.</p>
+      <p>
+        Modern, clean and professional websites
+        tailored to your brand and business.
+      </p>
     </article>
 
     <article class="card">
       <div class="symbol">▣</div>
       <h3>Responsive Design</h3>
-      <p>Websites designed to look great on mobile phones, tablets and computers.</p>
+      <p>
+        Websites designed to look great on mobile
+        phones, tablets and computers.
+      </p>
     </article>
 
     <article class="card">
       <div class="symbol">⚙</div>
       <h3>Website Support</h3>
-      <p>3 days of post-launch support to help you get started with your new website.</p>
+      <p>
+        3 days of post-launch support to help
+        you get started with your new website.
+      </p>
     </article>
 
     <article class="card">
       <div class="symbol">★</div>
       <h3>Professional Review Systems</h3>
-      <p>Customer reviews, five-star ratings, review moderation and business replies to help build customer trust.</p>
+      <p>
+        Customer reviews, star ratings, business
+        replies and advanced moderation options
+        to help build customer trust.
+      </p>
     </article>
 
     <article class="card">
       <div class="symbol">⛨</div>
       <h3>Website Security</h3>
-      <p>Anti-bot protection, spam filtering and secure review submissions for advanced website features.</p>
+      <p>
+        Cloudflare Turnstile anti-bot protection,
+        AI-assisted review moderation and advanced
+        spam filtering, depending on your package.
+      </p>
     </article>
 
     <article class="card">
       <div class="symbol">↗</div>
       <h3>Social Integration</h3>
-      <p>Connect your website with Facebook, social media, contact buttons and business location maps.</p>
+      <p>
+        Connect your website with Facebook,
+        social media, contact buttons and
+        business location maps.
+      </p>
     </article>
 
   </div>
 </section>
 
+<!-- PRICING -->
+
 <section class="section" id="pricing">
 
   <div class="section-heading">
     <div class="eyebrow">Simple and transparent</div>
-    <h2>Choose Your <span class="gradient">Package</span></h2>
+
+    <h2>
+      Choose Your <span class="gradient">Package</span>
+    </h2>
+
     <p>Professional websites at affordable prices.</p>
   </div>
 
   <div class="grid">
 
+    <!-- BASIC -->
+
     <article class="card price-card">
+
       <div class="package">BASIC</div>
       <div class="price">£120</div>
+
       <p>Perfect for small businesses and individuals.</p>
 
       <ul>
         <li>Single-page website</li>
-        <li>Modern design</li>
+        <li>Modern custom design</li>
         <li>Mobile-friendly layout</li>
         <li>Contact buttons</li>
+        <li>Customer review system</li>
+        <li>1–5 star customer ratings</li>
+        <li>Cloudflare Turnstile anti-bot protection</li>
         <li>3 days of support</li>
       </ul>
 
       <a class="btn"
          href="https://www.facebook.com/profile.php?id=61595684647520"
-         target="_blank" rel="noopener noreferrer">
+         target="_blank"
+         rel="noopener noreferrer">
         Order Basic
       </a>
+
     </article>
 
+    <!-- VIP -->
+
     <article class="card price-card">
+
       <div class="package">VIP</div>
       <div class="price">£250</div>
+
       <p>Ideal for businesses looking to grow online.</p>
 
       <ul>
         <li>2–3 website pages</li>
         <li>Custom website design</li>
         <li>Mobile-friendly layout</li>
-        <li>Contact and social links</li>
+        <li>Contact and social media links</li>
+        <li>Portfolio or project gallery</li>
+        <li>Website animations</li>
+        <li>Customer review system</li>
+        <li>1–5 star customer ratings</li>
+        <li>Cloudflare Turnstile anti-bot protection</li>
+        <li>Replies to customer reviews</li>
+        <li class="premium-feature">
+          AI-assisted review moderation
+        </li>
         <li>3 days of support</li>
       </ul>
 
       <a class="btn"
          href="https://www.facebook.com/profile.php?id=61595684647520"
-         target="_blank" rel="noopener noreferrer">
+         target="_blank"
+         rel="noopener noreferrer">
         Order VIP
       </a>
+
     </article>
 
+    <!-- PREMIUM -->
+
     <article class="card price-card premium">
+
       <div class="package">PREMIUM</div>
       <div class="price">£450</div>
-      <p>A complete professional website with advanced features.</p>
+
+      <p>
+        A complete professional website with
+        advanced features and protection.
+      </p>
 
       <ul>
         <li>3–5 website pages</li>
         <li>Premium custom design</li>
-        <li>Responsive layout</li>
-        <li>Portfolio or gallery</li>
-        <li>Custom animations</li>
-        <li class="premium-feature">Professional review system</li>
-        <li>Five-star customer ratings</li>
-        <li>AI-assisted review moderation</li>
+        <li>Fully responsive layout</li>
+        <li>Contact and social media links</li>
+        <li>Professional portfolio or gallery</li>
+        <li>Advanced custom animations</li>
+
+        <li class="premium-feature">
+          Professional customer review system
+        </li>
+
+        <li>1–5 star customer ratings</li>
         <li>Cloudflare Turnstile anti-bot protection</li>
-        <li>Anti-spam and advertising filters</li>
-        <li>Abusive content and threat filtering</li>
+        <li>Replies to customer reviews</li>
+
+        <li class="premium-feature">
+          Advanced AI-assisted review moderation
+        </li>
+
+        <li>Manual review moderation</li>
+        <li>Advanced anti-spam filtering</li>
+        <li>Advertising content filtering</li>
+        <li>Threat and abusive content filtering</li>
         <li>Suspicious link filtering</li>
         <li>Review approval and visibility controls</li>
-        <li>Replies to customer reviews</li>
-        <li>Secure review management access</li>
+        <li>Secure review management dashboard</li>
         <li>3 days of support</li>
       </ul>
 
       <a class="btn"
          href="https://www.facebook.com/profile.php?id=61595684647520"
-         target="_blank" rel="noopener noreferrer">
+         target="_blank"
+         rel="noopener noreferrer">
         Order Premium
       </a>
+
     </article>
 
   </div>
 
-  <p style="color:#a4afc3;text-align:center;font-size:13px;margin-top:25px;">
-    Any third-party service, hosting or domain charges will be discussed before your order.
+  <p class="pricing-note">
+    Any third-party service, hosting or domain charges
+    will be discussed before your order.
   </p>
 
 </section>
+
+<!-- PORTFOLIO -->
 
 <section class="section" id="portfolio">
 
   <div class="section-heading">
     <div class="eyebrow">Real projects</div>
-    <h2>Our <span class="gradient">Portfolio</span></h2>
+
+    <h2>
+      Our <span class="gradient">Portfolio</span>
+    </h2>
+
     <p>Discover websites created by Firic Digital Studio.</p>
   </div>
 
   <div class="grid">
 
+    <!-- OLLI HANDYMAN BRISTOL -->
+
     <article class="card portfolio-card">
 
       <a class="project-preview olli"
          href="https://olihandymanbristol.netlify.app/"
-         target="_blank" rel="noopener noreferrer">
+         target="_blank"
+         rel="noopener noreferrer">
         OLLI HANDYMAN<br>BRISTOL
       </a>
 
       <div class="project-info">
+
         <h3>Olli Handyman Bristol</h3>
+
         <p>
-          A professional business website featuring services,
-          a project gallery and an advanced customer review system
-          with anti-bot and anti-spam protection.
+          A professional business website featuring
+          services, a project gallery and an advanced
+          customer review system with anti-bot
+          and anti-spam protection.
         </p>
 
         <a class="btn"
            href="https://olihandymanbristol.netlify.app/"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
           Visit Live Website ↗
         </a>
+
       </div>
 
     </article>
+
+    <!-- BAXTER HANDYMAN LEEDS -->
 
     <article class="card portfolio-card">
 
       <a class="project-preview baxter"
          href="https://baxterhandymanleeds.netlify.app/"
-         target="_blank" rel="noopener noreferrer">
+         target="_blank"
+         rel="noopener noreferrer">
         BAXTER HANDYMAN<br>LEEDS
       </a>
 
       <div class="project-info">
+
         <h3>Baxter Handyman Leeds</h3>
+
         <p>
-          A handyman business website with a bold visual identity,
-          presented in our portfolio of web design projects.
+          A handyman business website with a bold
+          red and black visual identity, designed
+          to showcase professional services.
         </p>
 
         <a class="btn"
            href="https://baxterhandymanleeds.netlify.app/"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
           Visit Live Website ↗
         </a>
+
       </div>
 
     </article>
+
+    <!-- BRAINTREE HANDYMAN -->
 
     <article class="card portfolio-card">
 
       <a class="project-preview braintree"
          href="https://braintreehandymansom.netlify.app/"
-         target="_blank" rel="noopener noreferrer">
+         target="_blank"
+         rel="noopener noreferrer">
         BRAINTREE<br>HANDYMAN
       </a>
 
       <div class="project-info">
+
         <h3>Braintree Handyman</h3>
+
         <p>
-          A business website for handyman services,
-          presented in our portfolio of professional web design projects.
+          A handyman business website with a
+          distinctive yellow and black visual identity,
+          designed to present services online.
         </p>
 
         <a class="btn"
            href="https://braintreehandymansom.netlify.app/"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
           Visit Live Website ↗
         </a>
+
       </div>
 
     </article>
@@ -675,37 +800,52 @@ footer a {
   </div>
 </section>
 
+<!-- ABOUT US -->
+
 <section class="section" id="about">
 
   <div class="about">
+
     <div class="eyebrow">Who we are</div>
-    <h2>About <span class="gradient">Firic Digital Studio</span></h2>
+
+    <h2>
+      About <span class="gradient">Firic Digital Studio</span>
+    </h2>
 
     <p>
-      Firic Digital Studio creates modern, affordable and
-      professional websites for businesses across the UK.
-      Our goal is to make professional web design accessible,
-      helping businesses build a strong online presence
-      without unnecessary costs or complications.
+      Firic Digital Studio creates modern, affordable
+      and professional websites for businesses across
+      the UK. Our goal is to make professional web
+      design accessible, helping businesses build
+      a strong online presence without unnecessary
+      costs or complications.
     </p>
+
   </div>
 
 </section>
+
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
 
   <div class="eyebrow">Let's work together</div>
 
-  <h2>Ready to Build <span class="gradient">Your Website?</span></h2>
+  <h2>
+    Ready to Build
+    <span class="gradient">Your Website?</span>
+  </h2>
 
   <p>
-    Get in touch with us on Facebook to discuss your project,
-    choose your package and start building your online presence.
+    Get in touch with us on Facebook to discuss
+    your project, choose your package and start
+    building your online presence.
   </p>
 
   <a class="btn"
      href="https://www.facebook.com/profile.php?id=61595684647520"
-     target="_blank" rel="noopener noreferrer">
+     target="_blank"
+     rel="noopener noreferrer">
     Contact Us on Facebook ↗
   </a>
 
@@ -714,13 +854,21 @@ footer a {
 </main>
 
 <footer>
-  <p>© 2026 Firic Digital Studio. All rights reserved.</p>
-  <p>Designed and developed by Firic Digital Studio.</p>
+
+  <p>
+    © 2026 Firic Digital Studio. All rights reserved.
+  </p>
+
+  <p>
+    Designed and developed by Firic Digital Studio.
+  </p>
 
   <a href="https://www.facebook.com/profile.php?id=61595684647520"
-     target="_blank" rel="noopener noreferrer">
+     target="_blank"
+     rel="noopener noreferrer">
     Facebook
   </a>
+
 </footer>
 
 </body>
